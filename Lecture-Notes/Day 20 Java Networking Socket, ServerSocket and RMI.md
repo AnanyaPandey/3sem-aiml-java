@@ -528,7 +528,7 @@ import java.rmi.registry.*;
 public class RMIClient {
     public static void main(String[] args) throws Exception {
         Registry r = LocateRegistry.getRegistry("localhost", 1099);
-        Calculator c = (Calculator) r.lookup("CalcService");
+            Calculator c = (Calculator) r.lookup("CalcService");
         System.out.println("10 + 20 = " + c.add(10, 20));
     }
 }
